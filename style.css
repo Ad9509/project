@@ -1,0 +1,42 @@
+html{
+  font-size: 25.89px;
+}
+img, video{
+	max-width: 100%;
+	height: auto;
+    
+}
+p{
+  text-align: left;
+}
+figcaption{font-size: .8rem;
+    
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: rgba(230, 152, 18, 0.92);
+}
+body{
+  background-color:  rgba(174, 115, 115, 0.69);
+    color: rgb(91, 12, 12);
+font-family: "Verdana Pro", Verdana, sans-serif;
+         
+}
+main{
+    max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li{
+  display: inline-block;
+  margin-right: 20px;
+}
